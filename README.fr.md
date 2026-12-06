@@ -8,11 +8,31 @@ Un système informatique peut-il apprendre par l’expérience, conserver ses ac
 
 ## Jalons
 
+### Du prototype reproductible à l’apprentissage
+
 - **Un prototype au comportement reproductible.** Deux implémentations indépendantes ont reproduit le même comportement dans la suite de tests examinée, y compris lors d’une reprise à partir d’un état sauvegardé. C’était une base solide pour comparer les performances.
 - **La première hypothèse de performance a été réfutée.** GLF a été plus lent que la meilleure solution de référence admissible dans les 125 configurations d’une étude préenregistrée sur un seul fil d’exécution, sur processeur. Ce résultat a clos cette première hypothèse et réorienté la recherche vers ce que le système pouvait apprendre et retenir.
 - **Un résultat d’apprentissage ciblé s’est confirmé.** Dans une expérience menée sur des cas réservés à l’évaluation, un prototype ultérieur a appris à relier une rétroaction différée à une action antérieure. Les méthodes de référence à base de graphes et de files d’attente ont donné exactement les mêmes résultats. Le comportement est établi et la question d’un avantage géométrique reste ouverte.
-- **Deux systèmes ont appris à jouer des rôles complémentaires.** Dans une tâche de levage simulée, aucun rôle ne leur avait été attribué au départ. Quand la rétroaction dépendait du résultat du levage commun, 15 paires sur 16 ont appris des rôles complémentaires, contre 3 sur 16 avec une rétroaction indépendante.
+
+### Apprendre par l’interaction
+
+- **Un système a appris à vérifier un indice avant d’agir.** Dans une recherche de nourriture simulée, il a appris à consulter un signal visuel quand cette vérification coûtait peu, et à choisir directement un plateau quand elle coûtait davantage. Les 32 configurations à faible coût ont satisfait au critère, contre 8 sur 32 dans la comparaison initiale.
+- **Un trajet appris s’est transposé à un corridor inédit.** En partant sans réponse motrice apprise, le système a acquis un trajet dans une pièce simulée. Après s’être exercé à deux distances, il a aussi franchi un corridor d’une longueur inconnue dans les 32 configurations testées. Les règles d’interprétation du signal visuel étaient fournies.
+- **Une habileté a été retrouvée après un changement du câblage moteur.** Au cours d’une simulation continue, le système a retrouvé sa capacité à atteindre sa cible sans redémarrage, dans les 96 configurations testées pour chacun des deux changements de câblage. Le système de comparaison, qui conservait ses anciennes correspondances motrices, n’y est parvenu dans aucun de ces cas.
+- **L’assemblage a révélé une limite à la généralisation.** Les 64 systèmes entraînés ont inséré la pièce dans le mauvais sens lors de leur première rencontre avec une combinaison inédite de pièce et de logement. Dix-sept avaient pourtant maîtrisé toutes les combinaisons sur lesquelles ils s’étaient exercés.
+- **Des trajets de communication plus courts ont coïncidé avec un coût d’assemblage plus élevé.** En simulation, une même disposition a réduit d’environ moitié le trafic d’une partie du calcul, tant pour le tri que pour l’assemblage. Le trafic total a baissé pour le tri et augmenté de 28 % pour l’assemblage. Ces deux résultats montrent l’intérêt de mesurer le coût de la tâche entière.
+
+### Apprendre avec un partenaire
+
+- **Une stratégie de recherche d’aide s’est transposée à de nouvelles configurations.** En simulation, la même règle de recherche a réussi dans les 1 992 cas réalisables réservés à l’évaluation. La méthode de référence fixe a échoué chaque fois qu’il fallait trouver une troisième option. Les deux méthodes ont échoué quand aucun trajet utilisable n’était disponible.
+- **Certains systèmes sont devenus interdépendants.** Dans une simulation où chacun devait atteindre une cible, 192 des 1 536 paires entraînées ensemble ont conservé une réponse coopérative qui leur a permis d’atteindre les deux cibles. Dans ces paires, les deux partenaires ont échoué lors des essais individuels.
 - **L’environnement a servi de mémoire partagée.** Dans une autre simulation, un système a laissé une marque que l’autre pouvait lire après la disparition du signal initial. Quatorze paires sur 16 ont appris une convention commune et l’ont utilisée pour trier des objets. Aucune paire n’a satisfait au critère dans les trois conditions témoins.
+- **Des partenaires ont appris des rôles complémentaires.** Dans une tâche de levage simulée, aucun rôle ne leur avait été attribué au départ. Lors d’une expérience de suivi où la fréquence des rétroactions positives était la même, 15 paires sur 16 ont appris à se répartir les rôles quand la rétroaction dépendait du levage commun, contre 2 sur 16 quand la rétroaction était indépendante du levage.
+- **La coopération s’est étendue à des partenaires inconnus.** Dans un autre essai, 15 systèmes qui avaient déjà réussi la tâche se sont exercés avec un nouvel indice sur l’action de leur partenaire. Tous ont ensuite coopéré avec des partenaires inconnus des deux types étudiés et conservé leur capacité à travailler avec leur partenaire d’origine.
+
+### Conserver les acquis
+
+- **Des habiletés peu sollicitées ont persisté après une période sans pratique.** Dans une tâche simulée où il fallait atteindre des cibles, le système a atteint les 192 cibles dès la première reprise des mouvements délaissés. Le système de comparaison, qui ne protégeait pas les acquis inutilisés, a raté les 192 cibles. Une représentation classique a reproduit le résultat positif.
 - **Deux habiletés ont persisté après le retrait du soutien initial.** En simulation, le système a appris deux tâches de manipulation et a conservé ses acquis en poursuivant la pratique. Sur une nouvelle séquence de test, 58 cas sur 80 ont satisfait au critère pour les deux habiletés avec un soutien initial, contre 5 sur 80 sans ce soutien. Ces gains ont exigé davantage de mouvements simulés et concernent les tâches étudiées.
 
 ## Les travaux qui situent GLF
@@ -21,11 +41,11 @@ Le calcul amorphe a montré comment des interactions locales peuvent produire un
 
 La coordination par modification d’un environnement partagé a déjà été étudiée dans des modèles de construction distribuée. L’expérience de GLF posait une question plus précise. Deux systèmes peuvent-ils apprendre une convention commune pour interpréter une marque après la disparition du signal initial ? [Coordination in Distributed Building](https://pubmed.ncbi.nlm.nih.gov/17758813/)
 
-GLF cherche à savoir si une organisation spatiale du calcul apporte un gain une fois le coût total pris en compte, et si les acquis résistent aux changements de l’environnement. La comparaison sur processeur a répondu à la première question pour un prototype et une famille de charges de travail. Les résultats montrent que des systèmes peuvent conserver certains acquis et apprendre à coopérer dans des simulations précises. L’avantage sur les approches classiques et le transfert vers des tâches véritablement nouvelles restent à établir.
+GLF cherche à savoir si une organisation spatiale du calcul apporte un gain une fois le coût total pris en compte, et si les acquis résistent aux changements de l’environnement. La comparaison sur processeur a répondu à la première question pour un prototype et une famille de charges de travail. Les résultats montrent une rétention des acquis, un transfert limité et une capacité de coopération dans des simulations précises. Un avantage général sur les approches classiques et le transfert entre différents types de tâches restent à établir.
 
 ## Prochaine étape
 
-La prochaine expérience porte sur des occasions d’agir qui disparaissent au bout d’un certain temps, indépendamment du système. Celui-ci peut avoir acquis une habileté et répondre trop tard pour l’utiliser. Je veux savoir si le fait d’accélérer une action apprise retarde systématiquement l’autre, et si ce compromis se retrouve quand on répète l’expérience. Les résultats actuels proviennent d’expériences logicielles. Les performances matérielles et la consommation d’énergie restent à évaluer.
+Dans la dernière comparaison terminée, modifier la vitesse de réponse a changé le temps écoulé dans les 160 comparaisons appariées, tout en préservant les acquis de chaque système. Ces environnements attendaient encore que le système agisse. La prochaine expérience étudiera ce qui se passe quand une occasion d’agir peut expirer d’elle-même, et si accélérer une action réduit de façon répétée les occasions d’exercer l’autre. Les performances matérielles et la consommation d’énergie restent à évaluer.
 
 ## Méthode de recherche
 
