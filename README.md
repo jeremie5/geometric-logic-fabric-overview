@@ -11,29 +11,29 @@ Can a computing system learn from experience, keep what it learns, and adapt whe
 ### From a reproducible prototype to a learning system
 
 - **A prototype with reproducible behavior.** Two independent implementations agreed on the prototype’s behavior across the audited test suite, including when execution resumed from saved state. That gave the project a firm basis for comparing performance.
-- **The first performance hypothesis failed.** GLF was slower than the best eligible alternative in all 125 configurations of a preregistered single-threaded CPU study. That result closed the first performance claim and shifted the research toward what the system could learn and retain.
+- **The first performance hypothesis failed.** GLF was slower than the best eligible alternative in every configuration tested in a preregistered single-threaded CPU study. That result closed the first performance claim and shifted the research toward what the system could learn and retain.
 - **A narrow learning result held up.** In a held-out experiment, a later prototype learned to associate delayed feedback with earlier actions. Conventional graph and queue baselines matched it exactly. That established the behavior and left the case for a geometric advantage open.
 
 ### Learning through interaction
 
-- **A learner acquired the habit of looking before acting.** In a simulated food-finding task, it learned to check a visual cue when checking was cheap and to choose a tray directly when checking was costly. All 32 low-cost settings passed, compared with 8 of 32 in the original comparison.
-- **A learned route transferred to an unfamiliar corridor.** Starting with no learned motor responses, the system acquired a route in a simulated room. After practice at two distances, it also solved a corridor length it had never encountered in all 32 tested settings. The rules for interpreting the visual cue were supplied.
-- **An acquired skill recovered after a change in motor wiring.** In a continuous simulation, the learner regained its reaching ability without a reset in all 96 tested configurations for each of two wiring changes. The comparison that retained its old motor mappings recovered in none of those cases.
-- **Assembly exposed a limit on generalization.** All 64 trained learners inserted the part in the wrong orientation on their first encounter with an unfamiliar part-and-socket combination. Seventeen had mastered every combination they had practiced.
+- **A learner acquired the habit of looking before acting.** In a simulated food-finding task, it learned to check a visual cue when checking was cheap and to choose a tray directly when checking was costly. Every low-cost setting passed, compared with 25% in the original comparison.
+- **A learned route transferred to an unfamiliar corridor.** Starting with no learned motor responses, the system acquired a route in a simulated room. After practice at two distances, it also solved a corridor length it had never encountered in every tested setting. The rules for interpreting the visual cue were supplied.
+- **An acquired skill recovered after a change in motor wiring.** In a continuous simulation, the learner regained its reaching ability without a reset in every tested configuration under both wiring changes. The comparison that retained its old motor mappings recovered in none of those cases.
+- **Assembly exposed a limit on generalization.** Every learner inserted the part in the wrong orientation on its first encounter with an unfamiliar part-and-socket combination. That included learners that had mastered every combination they had practiced.
 - **Shorter communication routes came with higher assembly costs.** A simulated layout roughly halved traffic for one part of the computation in both sorting and assembly. Total traffic fell for sorting and rose by 28% for assembly. The two tasks made a case for counting the cost of the whole job.
 
 ### Learning with a partner
 
-- **A strategy for finding help transferred to new layouts.** In simulation, the same search rule worked in all 1,992 feasible held-out cases. The fixed comparison missed every case that required finding a third option. Neither succeeded when a usable route was unavailable.
-- **Some learners came to depend on one another.** In a simulated reaching experiment, 192 of 1,536 jointly trained pairs retained a cooperative response and reached both targets together. In those pairs, both partners failed when tested alone.
-- **The environment became a shared memory.** In a separate simulation, one learner left a mark that another could read after the original cue was gone. Fourteen of 16 pairs learned a shared convention and used it to sort objects. No pair met the criterion in any of the three control conditions.
-- **Partners developed complementary roles.** In a simulated lifting task, neither learner started with an assigned role. In a follow-up that matched how often positive feedback occurred, 15 of 16 pairs learned a division of work when feedback depended on the shared lift, compared with 2 of 16 given feedback independent of the lift.
-- **Cooperation transferred to unfamiliar partners.** In a separate test, 15 previously successful learners practiced with access to a new cue about their partner’s action. All 15 then worked with unfamiliar partners of both tested types and kept their ability to work with their original partners.
+- **A strategy for finding help transferred to new layouts.** In simulation, the same search rule worked in every feasible held-out case. The fixed comparison missed every case that required looking beyond the initial options. Neither succeeded when a usable route was unavailable.
+- **Some learners came to depend on one another.** In a simulated reaching experiment, 12.5% of jointly trained pairs retained a cooperative response and reached both targets together. In those pairs, both partners failed when tested alone.
+- **The environment became a shared memory.** In a separate simulation, one learner left a mark that another could read after the original cue was gone. About 88% of pairs learned a shared convention and used it to sort objects. No pair in the control groups met the criterion.
+- **Partners developed complementary roles.** In a simulated lifting task, neither learner started with an assigned role. In a follow-up that matched how often positive feedback occurred, About 94% of pairs learned a division of work when feedback depended on the shared lift, compared with 13% given independent feedback.
+- **Cooperation transferred to unfamiliar partners.** In a separate test, previously successful learners practiced with a new cue about their partner’s action. They all went on to work with unfamiliar partners of both tested types and kept their ability to work with their original partners.
 
 ### Keeping skills over time
 
-- **Rarely used skills survived a period of disuse.** In a simulated reaching task, the learner hit all 192 targets on the first return to movements it had stopped practicing. The comparison without protection for unused skills missed all 192. A conventional representation reproduced the successful result.
-- **Two skills persisted after early support ended.** In a simulation, the system learned a pair of manipulation tasks and retained them through further practice. On a fresh test sequence, 58 of 80 cases met the two-skill criterion with early support, compared with 5 of 80 without it. The gains came with more simulated movement and were specific to the tasks studied.
+- **Rarely used skills survived a period of disuse.** In a simulated reaching task, the learner hit every target on the first return to movements it had stopped practicing. The comparison without protection for unused skills missed every target. A conventional representation reproduced the successful result.
+- **Two skills persisted after early support ended.** In a simulation, the system learned a pair of manipulation tasks and retained them through further practice. On a fresh test sequence, about 73% of cases met the two-skill criterion with early support, compared with 6% without it. The gains came with more simulated movement and were specific to the tasks studied.
 
 ## Where GLF fits
 
@@ -45,7 +45,7 @@ GLF asks whether organizing computation spatially buys anything once the total c
 
 ## What’s next
 
-In the latest completed comparison, changing response speed changed elapsed time in all 160 paired tests while preserving what each learner acquired and retained. Those environments still waited for the learner to act. The next experiment asks what happens when an opportunity can expire independently, and whether speeding up one learned action repeatedly costs opportunities to use the other. Hardware performance and energy use remain open questions.
+In the latest completed comparison, changing response speed changed elapsed time in every paired test while preserving what each learner acquired and retained. Those environments still waited for the learner to act. The next experiment asks what happens when an opportunity can expire independently, and whether speeding up one learned action repeatedly costs opportunities to use the other. Hardware performance and energy use remain open questions.
 
 ## Research methodology
 
