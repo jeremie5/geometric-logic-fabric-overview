@@ -6,6 +6,8 @@
 
 Can a computing system learn from experience, keep what it learns, and adapt when the world changes? I started Geometric Logic Fabric (GLF) to explore that question, beginning with a narrower one. Could organizing computation around spatial relationships pay off against well-optimized alternatives?
 
+GLF explores a spatially organized, event-driven computing substrate made up of interconnected local processing sites. The project investigates how local learning, structural plasticity, and interactions between sites can produce lasting adaptive behavior.
+
 ## Milestones
 
 ### From a reproducible prototype to a learning system

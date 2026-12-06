@@ -6,6 +6,8 @@
 
 Un système informatique peut-il apprendre par l’expérience, conserver ses acquis et s’adapter quand son environnement change ? J’ai lancé Geometric Logic Fabric (GLF) pour explorer cette question en commençant par une autre, plus précise. Est-ce qu’organiser les calculs selon des relations spatiales apporte un avantage face à des solutions bien optimisées ?
 
+GLF explore un substrat de calcul événementiel organisé dans l’espace et composé de sites de traitement locaux interconnectés. Le projet étudie comment l’apprentissage local, la plasticité structurelle et les interactions entre ces sites peuvent produire des comportements adaptatifs qui se maintiennent dans le temps.
+
 ## Jalons
 
 ### Du prototype reproductible à l’apprentissage
